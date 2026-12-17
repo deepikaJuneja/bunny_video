@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489913229258",
+    "project_id": "video-79ea1",
+    "storage_bucket": "video-79ea1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489913229258:android:76cc086b6fd1e89546f933",
+        "android_client_info": {
+          "package_name": "com.example.video_with_bunny"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADfZGzdeuYA4RjBav2hjaCKOu3B5oV_QI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
